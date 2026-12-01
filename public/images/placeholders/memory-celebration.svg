@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#FDF1ED"/>
+  <rect x="28" y="28" width="744" height="544" rx="8" fill="#FFF9F5" stroke="#EADBD3" stroke-width="1.5"/>
+  <circle cx="400" cy="230" r="92" fill="#F8E8E6" stroke="#C5A16B" stroke-opacity="0.6" stroke-width="1.4"/>
+  <path d="M400 172L414 210L454 212L422 236L433 274L400 252L367 274L378 236L346 212L386 210L400 172Z" fill="#C5A16B" fill-opacity="0.22" stroke="#C5A16B" stroke-width="1.4"/>
+  <path d="M310 365H490" stroke="#C98289" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="400" y="415" text-anchor="middle" font-family="Georgia, serif" font-size="25" fill="#493A38" font-style="italic">Celebration Moment</text>
+  <text x="400" y="450" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#8B7772" letter-spacing="1.8">PLACEHOLDER • LANDSCAPE</text>
+</svg>

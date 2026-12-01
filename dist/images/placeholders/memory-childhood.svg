@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none">
+  <rect width="640" height="640" fill="#FDF1ED"/>
+  <rect x="28" y="28" width="584" height="584" rx="8" fill="#FFF9F5" stroke="#EADBD3" stroke-width="1.5"/>
+  <circle cx="320" cy="255" r="95" fill="#F8E8E6" stroke="#C5A16B" stroke-opacity="0.5" stroke-width="1.2"/>
+  <path d="M320 212C333 230 348 242 348 260C348 276 335 289 320 289C305 289 292 276 292 260C292 242 307 230 320 212Z" fill="#D9A5A5" fill-opacity="0.35" stroke="#C98289" stroke-width="1.4"/>
+  <path d="M250 398H390" stroke="#C5A16B" stroke-opacity="0.5" stroke-width="1.2"/>
+  <text x="320" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#493A38" font-style="italic">Childhood Memory</text>
+  <text x="320" y="484" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#8B7772" letter-spacing="1.8">PLACEHOLDER • SQUARE</text>
+</svg>

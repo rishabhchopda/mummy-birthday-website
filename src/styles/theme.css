@@ -1,0 +1,38 @@
+:root {
+  /* Permanent Color Palette — Single Source of Truth */
+  --color-warm-ivory: #FFF9F5;
+  --color-soft-blush: #F8E8E6;
+  --color-rose-cream: #FDF1ED;
+  --color-dusty-rose: #C98289;
+  --color-muted-rose: #D9A5A5;
+  --color-champagne-gold: #C5A16B;
+  --color-deep-warm-brown: #493A38;
+  --color-muted-taupe: #8B7772;
+  --color-soft-beige: #EADBD3;
+  --color-pure-white: #FFFFFF;
+
+  /* Semantic Color Aliases */
+  --bg-main: var(--color-warm-ivory);
+  --bg-secondary: var(--color-soft-blush);
+  --bg-section-light: var(--color-rose-cream);
+  --bg-surface: var(--color-pure-white);
+
+  --accent-primary: var(--color-dusty-rose);
+  --accent-secondary: var(--color-muted-rose);
+  --accent-gold: var(--color-champagne-gold);
+
+  --text-primary: var(--color-deep-warm-brown);
+  --text-secondary: var(--color-muted-taupe);
+  --border-subtle: var(--color-soft-beige);
+
+  /* Typography */
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-script: 'Allura', cursive;
+
+  /* Shadows & Radii */
+  --shadow-delicate: 0 10px 30px -10px rgba(73, 58, 56, 0.08);
+  --shadow-card: 0 14px 36px -14px rgba(73, 58, 56, 0.11);
+  --shadow-polaroid: 0 16px 40px -16px rgba(73, 58, 56, 0.14);
+  --shadow-glow-gold: 0 0 40px rgba(197, 161, 107, 0.18);
+}

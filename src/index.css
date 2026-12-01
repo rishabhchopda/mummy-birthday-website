@@ -1,0 +1,100 @@
+@import "tailwindcss";
+@import "./styles/theme.css";
+
+@theme {
+  --color-ivory: #FFF9F5;
+  --color-blush: #F8E8E6;
+  --color-cream: #FDF1ED;
+  --color-rose: #C98289;
+  --color-muted-rose: #D9A5A5;
+  --color-gold: #C5A16B;
+  --color-brown: #493A38;
+  --color-taupe: #8B7772;
+  --color-beige: #EADBD3;
+  --color-white: #FFFFFF;
+
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-script: 'Allura', cursive;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.5rem;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    line-height: 1.75;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    color: var(--text-primary);
+    font-weight: 500;
+    line-height: 1.2;
+  }
+
+  ::selection {
+    background-color: rgba(201, 130, 137, 0.22);
+    color: var(--text-primary);
+  }
+}
+
+/* Soft subtle paper grain effect using pure CSS radial gradients */
+.paper-texture {
+  background-image:
+    radial-gradient(rgba(197, 161, 107, 0.045) 1px, transparent 0),
+    radial-gradient(rgba(201, 130, 137, 0.035) 1px, transparent 0);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+}
+
+@media (min-width: 640px) {
+  .letter-ruled {
+    background-image: repeating-linear-gradient(
+      to bottom,
+      transparent,
+      transparent 35px,
+      rgba(234, 219, 211, 0.55) 35px,
+      rgba(234, 219, 211, 0.55) 36px
+    );
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

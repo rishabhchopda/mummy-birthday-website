@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" fill="none">
+  <rect width="600" height="750" fill="#FDF1ED"/>
+  <rect x="28" y="28" width="544" height="694" rx="8" fill="#FFF9F5" stroke="#EADBD3" stroke-width="1.5"/>
+  <circle cx="268" cy="295" r="74" fill="#F8E8E6" stroke="#C98289" stroke-opacity="0.5" stroke-width="1.2"/>
+  <circle cx="336" cy="308" r="68" fill="#FDF1ED" stroke="#C5A16B" stroke-opacity="0.55" stroke-width="1.2"/>
+  <path d="M225 450H375" stroke="#C5A16B" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="300" y="502" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#493A38" font-style="italic">With You, Mummy</text>
+  <text x="300" y="538" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#8B7772" letter-spacing="1.8">PLACEHOLDER • PORTRAIT</text>
+</svg>
