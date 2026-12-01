@@ -127,7 +127,7 @@ export const SITE_CONTENT = {
       'I love you. Always.',
     ],
     signOff: 'With love,',
-    signature: 'Your child.',
+    signature: 'Rishabh',
   },
 
   celebration: {
